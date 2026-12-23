@@ -1,0 +1,14 @@
+/FitCloudPro-SDK-Android/
+/FitCloudPro-SDK-Android-*/
+/VMAXNET-Pulse.tbwf
+/watchfaces/
+__pycache__/
+*.py[cod]
+.gradle/
+.idea/
+build/
+*.apk
+*.aab
+*.log
+*.keystore
+local.properties

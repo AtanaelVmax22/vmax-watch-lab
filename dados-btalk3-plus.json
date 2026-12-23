@@ -1,0 +1,19 @@
+{
+  "modelo": "Zeblaze Btalk 3 Plus",
+  "software_exibido": "V1.14",
+  "identificador_exibido": "448A",
+  "resolucao": [360, 360],
+  "chip_exato": null,
+  "origem": "Transcrição dos prints fornecidos pelo usuário, dezembro de 2026. Sem leitura direta nesta sessão.",
+  "servicos": {
+    "comunicacao_provavel": "000001ff-3c17-d293-8e48-14fe2e4da212",
+    "ota": "0000d0ff-3c17-d293-8e48-14fe2e4da212",
+    "dfu": "00006287-3c17-d293-8e48-14fe2e4da212"
+  },
+  "leituras_hex": {
+    "FFF1": "0B-00-1D-00-5A-01-00-F7-00-00-00-00-00-00",
+    "FFF3": "14-00",
+    "FFE0": "00-0A-90-27-01-00-00-00-91-27-02-30-14-00-93-27-40-10-80-66-94-27-19-01-00-01-95-27-19-01-00-01-97-27-23-3D-68-00-96-27-01-8A-04-04-98-27-01-8A-04-04-9C-27-02-E0-1C-00-9D-27-02-60-0F-00",
+    "FFF4": "09-91-27-00-20-00-00-93-27-00-00-14-00-94-27-00-00-02-00-95-27-00-00-06-00-97-27-00-A0-00-00-96-27-00-20-00-00-98-27-00-20-03-00-9C-27-00-A0-01-00-9D-27-00-90-02-00"
+  }
+}
